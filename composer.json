@@ -1,0 +1,11 @@
+{
+    "name": "snack-bar/sistema-de-gestao",
+    "description": "Sistema de gestão para um snack-bar.",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "require": {}
+}
